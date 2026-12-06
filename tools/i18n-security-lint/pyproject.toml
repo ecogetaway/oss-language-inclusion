@@ -31,6 +31,7 @@ dependencies = []
 Homepage = "https://github.com/ecogetaway/oss-language-inclusion/tree/main/tools/i18n-security-lint"
 Repository = "https://github.com/ecogetaway/oss-language-inclusion"
 Issues = "https://github.com/ecogetaway/oss-language-inclusion/issues"
+Changelog = "https://github.com/ecogetaway/oss-language-inclusion/releases"
 Security = "https://github.com/ecogetaway/oss-language-inclusion/blob/main/SECURITY.md"
 
 [project.scripts]
