@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+type: software
+title: "Open Source Language Inclusion: evidence on localization review in open source, and i18n-security-lint"
+abstract: >-
+  Evidence on how localization contributions from under-served locales are
+  reviewed upstream in open-source projects, drawn from public case studies,
+  together with reusable specifications and tooling. Includes
+  i18n-security-lint, a CI scanner for defects in translated strings
+  (bidirectional-text controls, injected markup, format-string drift and
+  broken interpolation).
+authors:
+  - given-names: Sanjay
+    family-names: C.
+    website: "https://ecogetaway.github.io/"
+repository-code: "https://github.com/ecogetaway/oss-language-inclusion"
+url: "https://oss-infrastructure-initiative.netlify.app/language-inclusion"
+license: Apache-2.0
+version: 0.2.1
+date-released: 2026-08-26
+keywords:
+  - localization
+  - internationalization
+  - i18n
+  - translation
+  - open-source governance
+  - code review
+  - unicode
+  - gettext
+  - xliff
+references:
+  - type: blog
+    title: "Open Source's Hidden Language Gap"
+    authors:
+      - given-names: Sanjay
+        family-names: C.
+    publisher:
+      name: "Communications of the ACM (BLOG@CACM)"
+    url: "https://cacm.acm.org/blogcacm/open-sources-hidden-language-gap/"
+    date-published: 2026-05-08
+  - type: article
+    title: "What Five Localization Pull Requests Revealed About Open Source Governance"
+    authors:
+      - given-names: Sanjay
+        family-names: C.
+    journal: DevOps.com
+    url: "https://devops.com/what-five-localization-pull-requests-revealed-about-open-source-governance-a-field-report-on-open-sources-i18n-infrastructure-gap/"
+    date-published: 2026-06-19
