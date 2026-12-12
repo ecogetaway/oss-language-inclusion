@@ -1,0 +1,289 @@
+diff --git a/apps/web/src/locales/hi/messages.po b/apps/web/src/locales/hi/messages.po
+index fd547aa..07b7427 100644
+--- a/apps/web/src/locales/hi/messages.po
++++ b/apps/web/src/locales/hi/messages.po
+@@ -466,7 +466,7 @@ msgstr "Treg जोड़ें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Add trigger"
+-msgstr ""
++msgstr "ट्रिगर जोड़ें"
+ 
+ #: src/pages/PluginsOverlay.tsx
+ msgid "Added"
+@@ -490,7 +490,7 @@ msgstr "उन्नत"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Advanced..."
+-msgstr ""
++msgstr "उन्नत..."
+ 
+ #: src/pages/Shell.tsx
+ msgid "Agent computer"
+@@ -757,7 +757,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Available after the routine is saved"
+-msgstr ""
++msgstr "रूटीन सहेजे जाने के बाद उपलब्ध"
+ 
+ #: src/pages/shell/bot-credentials.tsx
+ msgid "Available to this bot's shell commands as {commandVariable}"
+@@ -1192,7 +1192,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Coming soon"
+-msgstr ""
++msgstr "जल्द आ रहा है"
+ 
+ #: src/pages/McpServersOverlay.tsx
+ #: src/pages/RoutineEditor.tsx
+@@ -1891,7 +1891,7 @@ msgstr "नया स्पेस बनाएं"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Create Routine"
+-msgstr ""
++msgstr "रूटीन बनाएं"
+ 
+ #: src/components/AskCard.tsx
+ #: src/pages/shell/dialogs.tsx
+@@ -2508,7 +2508,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Git event"
+-msgstr ""
++msgstr "Git इवेंट"
+ 
+ #: src/pages/MessagingSettingsOverlay.tsx
+ #: src/pages/Shell.tsx
+@@ -2541,7 +2541,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "header"
+-msgstr ""
++msgstr "हेडर"
+ 
+ #: src/pages/shell/bot-credentials.tsx
+ msgid "Header \"{header}\""
+@@ -2743,7 +2743,7 @@ msgstr "मेमोरी रखें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "key"
+-msgstr ""
++msgstr "कुंजी"
+ 
+ #: src/pages/KnowledgeSection.tsx
+ msgid "Knowledge"
+@@ -2785,7 +2785,7 @@ msgstr "लाइट"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Linear issue"
+-msgstr ""
++msgstr "Linear इश्यू"
+ 
+ #: src/pages/MessagingSettingsOverlay.tsx
+ msgid "Link a chat app"
+@@ -3032,7 +3032,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Message event"
+-msgstr ""
++msgstr "संदेश इवेंट"
+ 
+ #: src/pages/Shell.tsx
+ msgid "Message from {peer}"
+@@ -3197,7 +3197,7 @@ msgstr "इस समूह को नाम दें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Name this routine"
+-msgstr ""
++msgstr "इस रूटीन को नाम दें"
+ 
+ #: src/lib/roster-status.ts
+ msgid "Needs an answer"
+@@ -3374,7 +3374,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "No trigger"
+-msgstr ""
++msgstr "कोई ट्रिगर नहीं"
+ 
+ #: src/pages/ScratchpadSection.tsx
+ msgid "None yet"
+@@ -3435,7 +3435,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "On a schedule"
+-msgstr ""
++msgstr "शेड्यूल पर"
+ 
+ #. placeholder {0}: preset.time
+ #: src/pages/RoutineSchedule.tsx
+@@ -3564,7 +3564,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "PagerDuty incident"
+-msgstr ""
++msgstr "PagerDuty घटना"
+ 
+ #: src/pages/ScratchpadSection.tsx
+ msgid "Park"
+@@ -3614,7 +3614,7 @@ msgstr "अपनी API कुंजी पेस्ट करें, फिर
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Paused"
+-msgstr ""
++msgstr "रोका गया"
+ 
+ #: src/components/call/VoiceChatCard.tsx
+ msgid "Phone call"
+@@ -3663,7 +3663,7 @@ msgstr "चैट में “कोई बदलाव नहीं” पो
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "POST to"
+-msgstr ""
++msgstr "इस पर POST करें"
+ 
+ #. placeholder {0}: props.name
+ #: src/components/ArtifactFileCard.tsx
+@@ -3880,7 +3880,7 @@ msgstr "बदलाव ट्रिगर हटाएँ"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Remove Git event"
+-msgstr ""
++msgstr "Git इवेंट हटाएं"
+ 
+ #. placeholder {0}: mention.name
+ #: src/pages/Shell.tsx
+@@ -3889,11 +3889,11 @@ msgstr "उल्लेख {0} हटाएं"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Remove message trigger"
+-msgstr ""
++msgstr "संदेश ट्रिगर हटाएं"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Remove schedule"
+-msgstr ""
++msgstr "शेड्यूल हटाएं"
+ 
+ #. placeholder {0}: selectedSkill.name
+ #: src/pages/Shell.tsx
+@@ -3902,7 +3902,7 @@ msgstr "स्किल {0} हटाएं"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Remove webhook"
+-msgstr ""
++msgstr "वेबहुक हटाएं"
+ 
+ #: src/pages/Shell.tsx
+ msgid "Removed with chat, computer, and memory."
+@@ -4070,7 +4070,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Rotate key"
+-msgstr ""
++msgstr "कुंजी बदलें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ #: src/pages/Shell.tsx
+@@ -4087,7 +4087,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Run at"
+-msgstr ""
++msgstr "चलाने का समय"
+ 
+ #: src/pages/RoutineRunHistory.tsx
+ msgid "Run history"
+@@ -4115,7 +4115,7 @@ msgstr "चल रहा है…"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Runs when this bot receives a verified message from this provider."
+-msgstr ""
++msgstr "जब इस बॉट को इस प्रोवाइडर से सत्यापित संदेश मिले, तब चलता है।"
+ 
+ #: src/components/AskCard.tsx
+ #: src/components/teach/SkillDraftCard.tsx
+@@ -4162,7 +4162,7 @@ msgstr "सहेजा गया।"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Saved. Rotate to reveal."
+-msgstr ""
++msgstr "सहेजा गया। देखने के लिए कुंजी बदलें।"
+ 
+ #: src/components/ComputerUpdateProgress.tsx
+ msgid "Saving your workspace"
+@@ -4288,7 +4288,7 @@ msgstr "भेजा जा रहा है…"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Sentry alert"
+-msgstr ""
++msgstr "Sentry अलर्ट"
+ 
+ #: src/pages/memory-providers/SerenitySettingsForm.tsx
+ msgid "Serenity endpoint is required."
+@@ -4457,11 +4457,11 @@ msgstr "{0} को छोड़ा गया"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Slack message"
+-msgstr ""
++msgstr "Slack संदेश"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Slack not enabled"
+-msgstr ""
++msgstr "Slack चालू नहीं है"
+ 
+ #: src/components/composer/HoldToTalk.tsx
+ msgid "Slide up to lock"
+@@ -4642,11 +4642,11 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Teams message"
+-msgstr ""
++msgstr "Teams संदेश"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Teams not enabled"
+-msgstr ""
++msgstr "Teams चालू नहीं है"
+ 
+ #: src/components/computer/ComputerWorkspace.tsx
+ msgid "Terminal"
+@@ -4662,7 +4662,7 @@ msgstr "API कुंजी का परीक्षण करें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Test run"
+-msgstr ""
++msgstr "परीक्षण रन"
+ 
+ #: src/components/ModelConnectionPreflightNotice.tsx
+ msgid "Test sign-in"
+@@ -5114,7 +5114,7 @@ msgstr ""
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "Webhook"
+-msgstr ""
++msgstr "वेबहुक"
+ 
+ #: src/pages/shell/bot-credentials.tsx
+ msgid "Website login"
+@@ -5143,7 +5143,7 @@ msgstr "आप कौन-सा परिणाम दिखाकर बता
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "What should this routine do each time it runs?"
+-msgstr ""
++msgstr "हर बार चलने पर इस रूटीन को क्या करना चाहिए?"
+ 
+ #: src/pages/shell/bot-panel.tsx
+ msgid "What this bot is for"
+@@ -5159,7 +5159,7 @@ msgstr "किसकी निगरानी करें"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "When a webhook fires"
+-msgstr ""
++msgstr "जब कोई वेबहुक चलता है"
+ 
+ #: src/pages/RoutineEditor.tsx
+ msgid "When something changes"
